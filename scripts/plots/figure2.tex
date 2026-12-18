@@ -1,0 +1,31 @@
+\input{style.tex}
+\begin{document}
+\begin{tikzpicture}
+\begin{groupplot}[pair,group style={group size=2 by 1,horizontal sep=1.58cm},
+  xmin=0.73,xmax=10.29,xtick={1,2,4,6,8,10}]
+\nextgroupplot[
+  title={Binding-potential tail},
+  ylabel={$\zeta$},
+  ymin=-22.2,ymax=0,
+  ytick={-20,-15,-10,-5,0},
+  yticklabel style={/pgf/number format/fixed},
+]
+\addplot[potential,branch] table[x=b,y=zeta] {curve.dat};
+\addplot[potential,selected] table[x=b,y=zeta] {table.dat};
+\addplot[endpoint] table[x=b,y=zeta] {exact.dat};
+\nextgroupplot[
+  title={Winding-field tail},
+  ylabel={$\gamma$},
+  ymode=log,log basis y=10,
+  ymin=1.95,ymax=1450,
+  ytick={1,10,100,1000},
+  minor y tick num=8,
+]
+\addplot[winding,branch] table[x=b,y=gamma] {curve.dat};
+\addplot[winding,selected] table[x=b,y=gamma] {table.dat};
+\addplot[endpoint] table[x=b,y=gamma] {exact.dat};
+\end{groupplot}
+\path (group c1r1.south west) -- (group c2r1.south east)
+  node[midway,below=22pt,text=ink] {$b$ \enspace (temperature decreases to the right)};
+\end{tikzpicture}
+\end{document}

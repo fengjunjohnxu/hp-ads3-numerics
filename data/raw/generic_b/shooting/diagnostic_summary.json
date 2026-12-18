@@ -1,0 +1,9 @@
+{
+  "all_matching_rank_four": true,
+  "max_gamma_relative_change": 1.829647544582258e-13,
+  "max_sigma_relative_change": 4.374278717023117e-14,
+  "max_normalized_all_equation_residual": 6.662487167372022e-11,
+  "max_normalized_constraint_residual": 3.2452747471692364e-15,
+  "max_normalized_first_order_consistency": 1.5503026538106474e-10,
+  "max_sigma_flux_relative": 3.4498114076660915e-13
+}

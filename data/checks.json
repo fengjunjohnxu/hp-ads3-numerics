@@ -1,0 +1,70 @@
+{
+  "runtime": {
+    "python": "3.9.6",
+    "numpy": "2.0.2",
+    "scipy": "1.13.1"
+  },
+  "selected_profiles": {
+    "normalized_all_equation_residual": 9.047661615383398e-10,
+    "normalized_constraint_residual": 5.639226884366582e-15,
+    "sigma_flux_relative": 1.3260947895154779e-11,
+    "sigma_fit_relative": 1.9984014442984664e-15,
+    "gamma_fit_relative": 3.552713678800507e-15,
+    "gamma_integral_relative": 1.386834912042525e-11
+  },
+  "max_gamma_integral_error_unrefined_continuation": {
+    "b": 1.333521432163324,
+    "relative": 1.5214961958113764e-11
+  },
+  "max_relative_spreads": {
+    "zeta_and_eta": {
+      "collocation": 1.251373904935355e-10,
+      "shooting": 3.1523318470640605e-11
+    },
+    "gamma": {
+      "collocation": 2.97591938351188e-10,
+      "shooting": 1.862438986438919e-10
+    }
+  },
+  "shooting_vs_collocation": {
+    "sigma_relative": 5.029310301551959e-13,
+    "gamma_relative": 1.3704593015972932e-12,
+    "chi_profile_center_normalized": 1.6738908783708048e-12,
+    "U_profile_center_normalized": 1.2176187988684068e-12
+  },
+  "match_radius_variation": {
+    "all_matching_rank_four": true,
+    "max_gamma_relative_change": 1.829647544582258e-13,
+    "max_sigma_relative_change": 4.374278717023117e-14,
+    "max_normalized_all_equation_residual": 6.662487167372022e-11,
+    "max_normalized_constraint_residual": 3.2452747471692364e-15,
+    "max_normalized_first_order_consistency": 1.5503026538106474e-10,
+    "max_sigma_flux_relative": 3.4498114076660915e-13
+  },
+  "max_reconstruction_error_finest": 1.0971962580830877e-11,
+  "finite_difference_rank_check": true,
+  "rank_check_b": [
+    1.0,
+    1.25,
+    2.5,
+    10.0
+  ],
+  "slopes_at_one": {
+    "eta": 0.4305925888992159,
+    "zeta": -0.8611851777984318,
+    "gamma": 3.6645264603716674
+  },
+  "flat_core": {
+    "A": 1.045451242560696,
+    "P_c": -4.873741144155758,
+    "c0": 0.3522590659328415,
+    "r_half": 0.5740761287602071,
+    "max_relative_fit_error_to_r3": 0.0074893634438152334
+  },
+  "b50": {
+    "eta": 126.73523492538673,
+    "rho_core": 0.0888282922799078,
+    "R_half_over_ell": 0.051089143039551074,
+    "r_half": 0.575144942318192
+  }
+}

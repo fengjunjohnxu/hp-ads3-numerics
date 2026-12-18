@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying paper and state the version of the numerical supplement used."
+title: "Numerical supplement to Horowitz-Polchinski strings in AdS3 with pure NS-NS flux"
+type: software
+repository-code: "https://github.com/fengjunjohnxu/hp-ads3-numerics"
+license: MIT
+version: "1.0.0"
+authors:
+  - family-names: Apolo
+    given-names: Luis
+  - family-names: Lai
+    given-names: Wen-Xin
+  - family-names: Shi
+    given-names: Xiaoyi
+  - family-names: Song
+    given-names: Wei
+  - family-names: Xu
+    given-names: Fengjun
+abstract: "Numerical solutions, radial profiles, independent comparisons and plotting scripts for a positive winding condensate in thermal AdS3 at leading order in the large-k expansion."
+keywords:
+  - string theory
+  - thermal AdS3
+  - winding condensates
+  - boundary value problems
+  - numerical methods
+preferred-citation:
+  type: unpublished
+  title: "Horowitz-Polchinski strings in AdS3 with pure NS-NS flux"
+  authors:
+    - family-names: Apolo
+      given-names: Luis
+    - family-names: Lai
+      given-names: Wen-Xin
+    - family-names: Shi
+      given-names: Xiaoyi
+    - family-names: Song
+      given-names: Wei
+    - family-names: Xu
+      given-names: Fengjun

@@ -1,0 +1,36 @@
+\documentclass[border=3pt]{standalone}
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\usepackage{pgfplots}
+\usepgfplotslibrary{groupplots}
+\definecolor{potential}{HTML}{235B78}
+\definecolor{winding}{HTML}{8E493C}
+\definecolor{gridline}{HTML}{E3E7E9}
+\definecolor{ink}{HTML}{20252A}
+\definecolor{muted}{HTML}{566274}
+\pgfplotsset{
+  compat=1.17,
+  paper/.style={
+    scale only axis,
+    axis lines*=left,
+    axis line style={ink,line width=0.55pt},
+    tick align=outside,
+    major tick length=2.8pt,
+    minor tick length=1.4pt,
+    tick style={ink,line width=0.45pt},
+    tick label style={font=\small,text=ink},
+    label style={font=\normalsize,text=ink},
+    title style={font=\small,text=ink,yshift=1pt},
+    major grid style={draw=gridline,line width=0.38pt},
+    clip mode=individual,
+  },
+  pair/.style={
+    paper,
+    width=6.05cm,height=4.25cm,
+    ymajorgrids,
+  },
+  branch/.style={line width=0.95pt,no marks},
+  selected/.style={only marks,mark=*,mark size=1.36pt},
+  endpoint/.style={only marks,mark=diamond*,mark size=2.45pt,
+    mark options={fill=white,draw=ink,line width=0.72pt}},
+}

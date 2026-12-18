@@ -1,0 +1,45 @@
+\input{style.tex}
+\definecolor{bluecurve}{HTML}{2672A2}
+\definecolor{greencurve}{HTML}{258A6C}
+\definecolor{goldcurve}{HTML}{B87B15}
+\definecolor{redcurve}{HTML}{AB414F}
+\newcommand{\profile}[3]{%
+  \addplot[#1,branch] table[x=rho,y=#3] {profile#2.dat};
+  \addplot[#1,only marks,mark=*,mark size=1.18pt,
+    mark options={fill=white,line width=.52pt},forget plot]
+    table[x=rho,y=#3] {shot#2.dat};
+}
+\newcommand{\panel}[1]{%
+  \addplot[ink,branch] table[x=rho,y=#1] {profile1.dat};
+  \profile{bluecurve}{1.25}{#1}
+  \profile{greencurve}{2.5}{#1}
+  \profile{goldcurve}{3.7}{#1}
+  \profile{redcurve}{10}{#1}
+}
+\begin{document}
+\begin{tikzpicture}
+\begin{groupplot}[
+  pair,
+  group style={group size=2 by 1,horizontal sep=1.9cm},
+  xmin=0,xmax=2.5,xtick={0,0.5,...,2.5},
+  xlabel={$\widehat{\rho}$},
+]
+\nextgroupplot[
+  ylabel={$\chi/\chi_c$},
+  ymin=0,ymax=1.035,ytick={0,0.2,...,1},
+  clip mode=global,clip marker paths=true,
+  legend style={draw=none,fill=white,font=\footnotesize,
+    at={(0.99,0.99)},anchor=north east,cells={anchor=west}},
+]
+\panel{chi}
+\legend{$b=1$,$b=1.25$,$b=2.5$,$b=3.7$,$b=10$}
+\nextgroupplot[
+  ylabel={$-\mathcal{U}$},
+  ymode=log,log basis y=10,
+  ymin=0.003,ymax=22,
+  ytick={0.01,0.1,1,10},
+]
+\panel{depth}
+\end{groupplot}
+\end{tikzpicture}
+\end{document}

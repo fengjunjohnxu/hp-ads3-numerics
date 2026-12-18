@@ -1,0 +1,21 @@
+\input{style.tex}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[
+  paper,
+  width=9.85cm,height=4.55cm,
+  xmin=0.7,xmax=10.3,
+  ymin=0,ymax=11,
+  xtick={1,...,10},
+  ytick={0,...,11},
+  extra y ticks={2,4,6,8,10},
+  extra y tick style={yticklabel=\empty,tick style={draw=none},ymajorgrids},
+  xlabel={$b$},
+  ylabel={$(4kG_N/\beta_H)\,S$},
+]
+\addplot[potential,branch] table[x=b,y=eta] {curve.dat};
+\addplot[potential,selected,mark size=1.35pt] table[x=b,y=eta] {markers.dat};
+\addplot[endpoint] table[x=b,y=eta] {exact.dat};
+\end{axis}
+\end{tikzpicture}
+\end{document}

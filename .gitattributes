@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.pdf binary
+*.png binary
+# Keep the original newline bytes of the numerical exports for SHA-256 verification.
+*.csv -text whitespace=cr-at-eol
+/data/raw/** linguist-generated=true
+/figures/** linguist-generated=true

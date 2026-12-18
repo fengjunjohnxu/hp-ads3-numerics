@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.ipynb_checkpoints/
+.pytest_cache/
+build/
+# Direct invocations of the individual numerical drivers
+/numerics/**/*.csv
+/numerics/**/*.json
+/numerics/**/*.log
+*.synctex.gz
+*.aux
+*.log
+*.out

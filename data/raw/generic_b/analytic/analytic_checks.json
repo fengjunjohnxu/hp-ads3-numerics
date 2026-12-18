@@ -1,0 +1,20 @@
+{
+  "symbolic_checks": {
+    "compact_scalar": "0",
+    "compact_poisson": "0",
+    "sech_power_radial_operator": "0",
+    "sech_power_poisson_lhs": "0",
+    "exact_b1_scalar": "0",
+    "exact_b1_poisson": "0",
+    "linearized_positive_operator": "0",
+    "linearized_other_operator": "0",
+    "V_inhomogeneous_identity": "0",
+    "Wronskian_gamma_identity": "0"
+  },
+  "passed_symbolic_count": 10,
+  "sigma_prime_at_one": "0.4305925888992159170448456382314179369749384126716068019116152",
+  "gamma_prime_at_one": "3.6645264603716673866789197469558574068533099660124347423625285",
+  "linear_response_max_abs_residual": "3.6222716e-71",
+  "green_exact_b1_max_abs_error": "4.5278395e-72",
+  "gamma_integral_exact_b1": "2.8284271247461900976033774484193961571393437507538961463533595"
+}

@@ -1,0 +1,41 @@
+\input{style.tex}
+\input{scales.tex}
+\newcommand{\markhalf}{%
+  \draw[muted,dashed,line width=.68pt]
+    (axis cs:\halfRadius,\pgfkeysvalueof{/pgfplots/ymin}) --
+    (axis cs:\halfRadius,\pgfkeysvalueof{/pgfplots/ymax})
+    node[anchor=north west,font=\small] {$r_{1/2}$};
+}
+\begin{document}
+\begin{tikzpicture}
+\begin{groupplot}[
+  pair,
+  group style={group size=2 by 1,horizontal sep=1.92cm},
+  xmin=0,xmax=2.75,xtick={0,0.5,...,2.5},
+]
+\nextgroupplot[
+  title={Winding profile},
+  ylabel={$\chi$},
+  ymin=0,ymax=145,ytick={0,40,80,120},
+]
+\markhalf
+\addplot[potential,branch,line width=1.2pt] table[x=r,y=chi] {large.dat};
+\addplot[potential,selected,mark size=1.95pt,mark options={draw=white}]
+  table[x=r,y=chi] {half.dat};
+\nextgroupplot[
+  title={Binding potential},
+  ylabel={$\mathcal{U}$},
+  ymin=-410,ymax=-140,ytick={-400,-350,...,-150},
+]
+\markhalf
+\draw[muted,densely dotted,line width=.73pt]
+  (axis cs:0,\threshold) -- (axis cs:2.75,\threshold)
+    node[anchor=north east,font=\small] {$-\mu/8$};
+\addplot[winding,branch,line width=1.2pt] table[x=r,y=U] {large.dat};
+\addplot[winding,selected,mark size=1.95pt,mark options={draw=white}]
+  table[x=r,y=U] {half.dat};
+\end{groupplot}
+\path (group c1r1.south west) -- (group c2r1.south east)
+  node[midway,below=22pt,text=ink] {Scaled radius $r=\sqrt{\eta}\,\rho$};
+\end{tikzpicture}
+\end{document}
