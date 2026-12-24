@@ -21,6 +21,8 @@ As the temperature decreases, the winding condensate becomes more concentrated. 
 | Figure 3 · $b=50$ and the large-$b$ limit | [AdS branch](data/raw/large_b/branch_coefficients.csv) · [Flat core](data/raw/large_b/asymptotics/core_profile.csv) | [Extended branch](numerics/large_b/solve_branch.py) · [Core solver](numerics/large_b/asymptotics/logarithmic_core.py) |
 | Appendix A · convergence and independent checks | [Method comparison](data/comparison.csv) · [Diagnostics](data/checks.json) | [Profile comparison](numerics/generic_b/reconcile.py) · [Five-field evolution](numerics/reconstruction_audit/full_evolution/check_full_evolution.py) · [Jacobian rank](numerics/count_btz/numerics/check_matching_rank.py) |
 
+The [Mathematica notebook](numerics/generic_b/fem/LargeKStringStar-sanitized.nb) uses finite elements to continue the $b=1$ solution to $b>1$ and to compute a nodal solution.
+
 ## Reproduce the results
 
 The CSV files and figures can be read directly. To run the calculations, use Python 3.9–3.12 and execute the following from the repository root in a POSIX shell.
